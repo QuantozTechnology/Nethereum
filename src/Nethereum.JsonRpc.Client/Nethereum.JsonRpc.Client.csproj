@@ -18,10 +18,12 @@
     <None Include="..\..\NethereumKey.snk" />
   </ItemGroup>
 	<ItemGroup Condition=" '$(TargetFramework)' != 'net35' AND '$(TargetFramework)' != 'netstandard1.1' AND '$(TargetFramework)' != 'net451' AND '$(TargetFramework)' != 'netcoreapp2.1' ">
-    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="[6.0.0,10)" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="[6.0.0,10]" />
   </ItemGroup>
 	<ItemGroup>
-	  <ProjectReference Include="..\Nethereum.Hex\Nethereum.Hex.csproj" />
+		<PackageReference Include="Nethereum.Hex" Version="5.0.0" />
+
+		<!--<ProjectReference Include="..\Nethereum.Hex\Nethereum.Hex.csproj" /> -->
 	</ItemGroup>
 
 
